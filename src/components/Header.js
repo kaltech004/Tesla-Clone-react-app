@@ -78,7 +78,6 @@ const Container = styled.div`
   left: 0;
   right: 0; //extends the header to the full width of the webpage
   z-index: 1;
-  border: 2px solid #000000; //Remove
 `;
 
 const Menu = styled.div`
